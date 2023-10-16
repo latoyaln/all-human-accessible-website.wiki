@@ -47,3 +47,7 @@ De tab werkt goed om omlaag te gaan op de website
 Tab - shift om door interactieve elementen te scrollen werkt niet helemaal soepel. Zo blijft het bijvoorbeeld bij het instagram gedeelte soms vast lopen/ gaat het niet verder omhoog.
 
 Als je vervolgens op enter drukt op een interactief element wordt je wel gestuurd naar de juiste site.
+
+### Screen reader
+
+De screen reader ging goed door de pagina heen. Zoals eerder vermeld zijn de afbeeldingen wel onduidelijk omdat deze geen alt tekst hebben. Bij het social media gedeelte was het soms ook best onduidelijk.
