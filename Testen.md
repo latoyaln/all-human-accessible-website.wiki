@@ -39,3 +39,11 @@ De contrast van de site is overal goed.
 
 
 ### Keyboard test
+
+Voor gebruikers die geen muis kunnen/ willen gebruiken is een toetsenbord navigatie essentieel. 
+
+De tab werkt goed om omlaag te gaan op de website
+
+Tab - shift om door interactieve elementen te scrollen werkt niet helemaal soepel. Zo blijft het bijvoorbeeld bij het instagram gedeelte soms vast lopen/ gaat het niet verder omhoog.
+
+Als je vervolgens op enter drukt op een interactief element wordt je wel gestuurd naar de juiste site.
