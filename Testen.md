@@ -31,7 +31,8 @@ Wat chasse wel goed doet is het gebruik van diverse juiste elementen en attribut
 
 Om de handmatige test uit te voeren heb ik gebruik gemaakt van https://www.a11yproject.com/checklist/ 
 
-Toen ik de HTML ging valideren zag ik dat er een paar <p> zijn geplaatst in een <h2>. Dit kan niet in deze context. Ook kwam er een paar keer weer uit dat de img geen alt hebben. Dit is belangrijk zodat mensen op een screenreader ook weten wat er te zien is. 
+Toen ik de HTML ging valideren zag ik dat er een paar <p> zijn geplaatst in een <h2>. 
+Dit kan niet in deze context. Ook kwam er een paar keer weer uit dat de img geen alt hebben. Dit is belangrijk zodat mensen op een screenreader ook weten wat er te zien is. 
 
 Ik zag dat er ergens een paar img zijn geplaatst zonder content erin: <img src="" /> 
 
