@@ -1,0 +1,26 @@
+# WCAG Audit test
+
+Ik heb een WCAG audit test gedaan op de website van Chasse Dance studios. Ik heb hiervoor gekozen omdat dit 1 van de initiatieven is van de opdracht van de Hallen.
+
+De bedoeling van de Chasse Dance studios site is dat mensen informatie krijgen over de dansstudio. Ook moet het gemakkelijk te vinden zijn hoe je je aanmeld voor dans lessen.
+
+![chasse](https://github.com/latoyaln/all-human-accessible-website/assets/76912011/749a0928-0420-4f0c-96cc-50b9e5b3e8f7)
+
+## Lighthouse Test
+
+Uit de lighthouse test is gekomen dat de site 73% toegankelijk is. 
+
+![toegankelijk](https://github.com/latoyaln/all-human-accessible-website/assets/76912011/e71df41f-fc20-4eec-a1ca-57c4e26edbdc)
+
+
+Dit komt omdat de afbeeldingen op de site geen alt attributen hebben. 
+
+![imgimg](https://github.com/latoyaln/all-human-accessible-website/assets/76912011/a17e64ea-d059-4516-9337-c455d9360d4b)
+
+De links op de site hebben geen waarneembare naam. Het zijn buttons met een icon/img maar verder geen informatie over wat deze doen.
+
+![links](https://github.com/latoyaln/all-human-accessible-website/assets/76912011/c2f08e49-46bd-4c67-ac0c-a7e067d8a836)
+
+Ze hebben er ook voor gezorgd dat je niet/ niet genoeg kan inzoomen op de site. Dit kan lastig zijn voor mensen die niet heel goed kunnen zien en moeten inzoomen
+
+![inzoomen](https://github.com/latoyaln/all-human-accessible-website/assets/76912011/6752359c-bb95-4c45-a46d-810ab1d1eb3c)
