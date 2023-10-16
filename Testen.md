@@ -24,3 +24,8 @@ De links op de site hebben geen waarneembare naam. Het zijn buttons met een icon
 Ze hebben er ook voor gezorgd dat je niet/ niet genoeg kan inzoomen op de site. Dit kan lastig zijn voor mensen die niet heel goed kunnen zien en moeten inzoomen
 
 ![inzoomen](https://github.com/latoyaln/all-human-accessible-website/assets/76912011/6752359c-bb95-4c45-a46d-810ab1d1eb3c)
+
+## Handmatige Test
+
+Om de handmatige test uit te voeren heb ik gebruik gemaakt van https://www.a11yproject.com/checklist/ 
+
