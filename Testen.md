@@ -25,7 +25,7 @@ Ze hebben er ook voor gezorgd dat je niet/ niet genoeg kan inzoomen op de site. 
 
 ![inzoomen](https://github.com/latoyaln/all-human-accessible-website/assets/76912011/6752359c-bb95-4c45-a46d-810ab1d1eb3c)
 
-Wat chasse wel goed doet is het gebruik van diverse juiste elementen en attributen. Zo gebruiken zij een <title> element in het document. De lijsten bevatten alleen maar <li> elementen. Aria attributen hebben goede waardes/inhoud.
+Wat chasse wel goed doet is het gebruik van diverse juiste elementen en attributen. Zo gebruiken zij een 'title' element in het document. De lijsten bevatten alleen maar 'li' elementen. Aria attributen hebben goede waardes/inhoud.
 
 ## Handmatige Test
 
