@@ -54,3 +54,16 @@ De screen reader ging goed door de pagina heen. Zoals eerder vermeld zijn de afb
 
 ![Schermafbeelding 2023-10-20 om 9 54 43 AM](https://github.com/latoyaln/all-human-accessible-website/assets/76912011/ac7a0139-9d31-4fe9-b4a0-d5883856bd14)
 
+## Presentatie
+
+Ik heb deze resultaten gepresenteerd en ik heb ook gekeken naar andere presentaties. Hier kwam uit dat er veel overeen komende problemen zijn bij verschillende sites. Zo hebben meerdere slecht presenterende sites geen alt tekst bij images.
+
+Tijdens het presenteren kwam ik ook achter meerdere problemen waar ik bij vast liep op de site. Zo heb ik gezien dat sommige links navigeren naar een lege pagina:
+
+![Schermafbeelding 2023-10-20 om 11 20 16 AM](https://github.com/latoyaln/all-human-accessible-website/assets/76912011/e270b85b-06ab-492e-8bab-a5683382e378)
+
+Ik heb dit laten zien tijdens de presentatie. Ik werd toen gewezen erop dat dit alleen bij links met sub links is
+
+![Schermafbeelding 2023-10-20 om 11 22 11 AM](https://github.com/latoyaln/all-human-accessible-website/assets/76912011/f4668dfe-df05-4f29-9ce1-e67a40c5296e)
+
+Ik vond dit interessant om te zien en ga proberen dit onderzoek door te sturen naar Chasse zodat zij hier op kunnen verbeteren.
