@@ -50,4 +50,7 @@ Als je vervolgens op enter drukt op een interactief element wordt je wel gestuur
 
 ### Screen reader
 
-De screen reader ging goed door de pagina heen. Zoals eerder vermeld zijn de afbeeldingen wel onduidelijk omdat deze geen alt tekst hebben. Bij het social media gedeelte was het soms ook best onduidelijk.
+De screen reader ging goed door de pagina heen. Zoals eerder vermeld zijn de afbeeldingen wel onduidelijk omdat deze geen alt tekst hebben. Bij het social media gedeelte was het soms ook best onduidelijk omdat het hier door elkaar heen ging.
+
+![Schermafbeelding 2023-10-20 om 9 54 43 AM](https://github.com/latoyaln/all-human-accessible-website/assets/76912011/ac7a0139-9d31-4fe9-b4a0-d5883856bd14)
+
