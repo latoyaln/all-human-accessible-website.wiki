@@ -56,7 +56,7 @@ De screen reader ging goed door de pagina heen. Zoals eerder vermeld zijn de afb
 
 ## Presentatie
 
-Ik heb deze resultaten gepresenteerd en ik heb ook gekeken naar andere presentaties. Hier kwam uit dat er veel overeen komende problemen zijn bij verschillende sites. Zo hebben meerdere slecht presenterende sites geen alt tekst bij images.
+Op vrijdag 20 oktober heb ik de resultaten gepresenteerd en ik heb ook gekeken naar andere presentaties. Hier kwam uit dat er veel overeen komende problemen zijn bij verschillende sites. Zo hebben meerdere slecht presenterende sites geen alt tekst bij images.
 
 Tijdens het presenteren kwam ik ook achter meerdere problemen waar ik bij vast liep op de site. Zo heb ik gezien dat sommige links navigeren naar een lege pagina:
 
@@ -67,3 +67,6 @@ Ik heb dit laten zien tijdens de presentatie. Ik werd toen gewezen erop dat dit 
 ![Schermafbeelding 2023-10-20 om 11 22 11 AM](https://github.com/latoyaln/all-human-accessible-website/assets/76912011/f4668dfe-df05-4f29-9ce1-e67a40c5296e)
 
 Ik vond dit interessant om te zien en ga proberen dit onderzoek door te sturen naar Chasse zodat zij hier op kunnen verbeteren.
+Verder kreeg ik goede reacties op mijn presentatie. Ik heb geleerd van andere presentaties dat het onderzoek uitgebreider kan. 
+
+Ik hoop dit te kunnen doen in een volgend onderzoek. Ik kijk zelf positief terug op het onderzoek omdat het mij heeft geleerd hoe ik een site toegankelijker maak.
