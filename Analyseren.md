@@ -12,3 +12,11 @@ Uit de lighthouse test is gekomen dat de site op dit moment 100% toegankelijk is
 
 Om de handmatige test uit te voeren heb ik gebruik gemaakt van https://www.a11yproject.com/checklist/
 
+Bij de HTML validator kwam ik erachter dat een target attribute niet in de img element mag.
+
+#### Keyboard test
+
+Voor gebruikers die geen muis kunnen/ willen gebruiken is een toetsenbord navigatie essentieel.
+
+De tab werkt goed om omlaag te gaan op de website en om te navigeren
+
